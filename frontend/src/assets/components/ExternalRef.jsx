@@ -18,7 +18,7 @@ function ExternalRef() {
     <div>
       <div className="absolute top-0 right-0 m-4">
         <div className="flex justify-center gap-4">
-          <a href="https://github.com/vmsaif/vehicle-dashboard" target="_blank" rel="noopener noreferrer" className={`${textColors} flex items-center gap-2`}>
+          <a href="https://github.com/afkdojo/vehicle-dashboard" target="_blank" rel="noopener noreferrer" className={`${textColors} flex items-center gap-2`}>
             <FaGithub />
             GitHub Repository
           </a>

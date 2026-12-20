@@ -27,7 +27,6 @@ jobs:
       - name: Checkout Source Repository
         uses: actions/checkout@v3
         with:
-          repository: vmsaif/vehicle-dashboard
           token: ${{ secrets.GITHUB_TOKEN }}
 
       # Step 2: Install Node.js
@@ -59,7 +58,7 @@ jobs:
         with:
           personal_token: ${{ secrets.PERSONAL_ACCESS_TOKEN }}
           publish_dir: frontend/dist
-          external_repository: vmsaif/vehicle-dashboard-static-frontend
+          external_repository: ${{ github.repository_owner }}/vehicle-dashboard-static-frontend
           publish_branch: main
           disable_nojekyll: true
           force_orphan: true

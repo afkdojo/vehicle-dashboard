@@ -1,6 +1,6 @@
 # Vehicle Dashboard
 
-[![Hits](https://hits.sh/github.com/vmsaif/vehicle-dashboard.svg?label=Visits&color=100b75)](https://hits.sh/github.com/vmsaif/vehicle-dashboard/)
+[![Hits](https://hits.sh/github.com/afkdojo/vehicle-dashboard.svg?label=Visits&color=100b75)](https://hits.sh/github.com/afkdojo/vehicle-dashboard/)
 
 
 A real-time vehicle dashboard built with React, Express, and PostgreSQL. The dashboard displays telemetry data from a database and allows users to interact with the vehicle settings through API endpoints.
@@ -8,7 +8,7 @@ A real-time vehicle dashboard built with React, Express, and PostgreSQL. The das
 The database has values which are used to render on the frontend.
 
 # Static Website Link:
-[Vehicle Dashboard (https://saifmahmud.dev/vehicle-dashboard-static-frontend/)](https://saifmahmud.dev/vehicle-dashboard-static-frontend/)
+[Vehicle Dashboard (https://afkdojo.github.io/vehicle-dashboard-static-frontend/)](https://afkdojo.github.io/vehicle-dashboard-static-frontend/)
 
 # Backend Console is rendered on the browser:
 [Vehicle Dashboard Backend Console (https://vehicle-dashboard.mahmudsaif-aws.us/)](https://vehicle-dashboard.mahmudsaif-aws.us/)
@@ -114,7 +114,7 @@ nvm use node
 
 ### Clone the repository
 ```bash
-git clone https://github.com/vmsaif/vehicle-dashboard.git
+git clone https://github.com/afkdojo/vehicle-dashboard.git
 cd vehicle-dashboard
 ```
 
